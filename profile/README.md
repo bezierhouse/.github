@@ -1,3 +1,3 @@
 # Bezierhouse
 
-Design tools built with AI: Figma plugins and small utilities for everyday design work.
+Design tools built with AI: plugins and small utilities for everyday design work.
